@@ -1,0 +1,9 @@
+[project]
+name = "hello-world-codex"
+version = "0.1.0"
+description = "Mini progetto per imparare Codex, Git e GitHub."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
